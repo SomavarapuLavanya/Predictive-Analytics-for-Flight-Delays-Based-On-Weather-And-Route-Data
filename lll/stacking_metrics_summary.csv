@@ -1,0 +1,2 @@
+accuracy_pct,balanced_accuracy_pct,precision_macro_pct,precision_micro_pct,recall_macro_pct,recall_micro_pct,f1_macro_pct,f1_micro_pct,f1_weighted_pct,roc_auc,precision_binary_pct,recall_binary_pct,f1_binary_pct
+99.8278088678433,96.31901840490798,99.91199765327076,99.8278088678433,96.31901840490798,99.8278088678433,98.04513204498619,99.8278088678433,99.82459442428595,1.0,99.82399530654152,100.0,99.91192014092778
